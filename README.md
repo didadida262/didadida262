@@ -12,7 +12,7 @@ I’m Isshin, an experienced senior engineer specializing in frontend and full-s
 ## 🚀 Projects
 
 * **Isshin Blog**: 🌐 https://isshin-kai.com
-* **Isshin-Etymonix-AI**: 📚 https://www.mileswang262.com/
+* **Isshin-Etymonix-AI**: 📚 http://47.98.156.56
 * **Isshin-AI-TextFlow**: 🎬 https://github.com/didadida262/Isshin-AI-TextFlow
 * **Annotation Platform (project_labelV2)**: 🎯 https://project-label-v2.vercel.app
 * **WebRTC点对点视频通信平台**: https://project-webrtc.vercel.app
